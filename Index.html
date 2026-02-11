@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e3a8a">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Tic Tac Toe</h1>
+
+<div class="game">
+  <div class="cell" onclick="play(this,0)"></div>
+  <div class="cell" onclick="play(this,1)"></div>
+  <div class="cell" onclick="play(this,2)"></div>
+
+  <div class="cell" onclick="play(this,3)"></div>
+  <div class="cell" onclick="play(this,4)"></div>
+  <div class="cell" onclick="play(this,5)"></div>
+
+  <div class="cell" onclick="play(this,6)"></div>
+  <div class="cell" onclick="play(this,7)"></div>
+  <div class="cell" onclick="play(this,8)"></div>
+</div>
+
+<h2 id="result"></h2>
+<button onclick="resetGame()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<style>
+  body {
+  text-align: center;
+  font-family: Arial;
+}
+
+.game {
+  width: 300px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+}
+</style>
+
+<script src="script.js"></script>
+
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
